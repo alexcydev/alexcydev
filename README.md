@@ -35,6 +35,7 @@ Aplico mis conocimientos mediante proyectos prácticos y documento mi avance té
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white) 
 ![C#](https://img.shields.io/badge/C%23-9B59D0?style=flat&logo=csharp&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 
 **Control de versiones y herramientas**
 
